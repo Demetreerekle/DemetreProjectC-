@@ -1,0 +1,8 @@
+foreach (var x in _transactionService.GetByUser(client.Username))
+{
+	Console.WriteLine(
+		$"[{x.CreatedAt:yyyy-MM-dd HH:mm}] {x.Type} | {x.Amount:F2} | Balance: {x.BalanceAfterTransaction:F2}");
+}
+
+Pause();
+break;
